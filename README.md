@@ -1,7 +1,7 @@
 # Otimizador_Vulkan_RX580_Acontese_by_eufrost
 # Otimizador Vulkan RX 580 para Acontese AMD Legacy
 
-[Português](#português) | [English](#english)
+[Português](#português) | [English](#english) | [Русский](#русский)
 
 ## Português
 
@@ -16,6 +16,7 @@ Um script para Windows (`.bat`) que ajusta e diagnostica o **Acontese AMD Legacy
 - Instala a correção de luz da água, com backup e verificação SHA-256.
 - Oferece 3 níveis de luz no menu [L]. O nível 3 melhora o visual, mas **perde FPS**.
 - Restaura as configurações pela opção [7].
+- Interface completa em português, inglês e russo (menu [9]); espanhol, francês, italiano e turco usam o inglês nas telas sem tradução.
 
 ### Como usar
 1. Feche o jogo.
@@ -41,6 +42,7 @@ A Windows script (`.bat`) that tunes and diagnoses **Acontese AMD Legacy**, a po
 - Installs the water lighting fix, with backup and SHA-256 verification.
 - Offers 3 light levels in menu [L]. Level 3 looks better but **costs FPS**.
 - Restores settings with option [7].
+- Interface fully localized in Portuguese, English and Russian (menu [9]); Spanish, French, Italian and Turkish fall back to English where not translated.
 
 ### How to use
 1. Close the game.
@@ -53,7 +55,33 @@ A Windows script (`.bat`) that tunes and diagnoses **Acontese AMD Legacy**, a po
 
 **Performance:** about 14 FPS on the test PC. Results may vary.
 
+## Русский
+
+### Что это за репозиторий
+Скрипт для Windows (`.bat`), который настраивает и диагностирует **Acontese AMD Legacy** — порт тайтла Xbox Series для Windows, адаптированный под Radeon RX 580 (Polaris). Этот репозиторий **не является портом** и не содержит игру или лаунчер.
+
+> ⚠️ **Проверено только на одной RX 580 (2048SP) с Acontese.** На других видеокартах, играх и портах тесты не проводились.
+
+### Как это работает
+- Применяет профили производительности к `rx580_env.txt` и настраивает `settings.ini`.
+- Открывает лаунчер, собирает логи сессии и восстанавливает прежний `rx580_env.txt` после закрытия игры.
+- Устанавливает исправление освещения воды с резервной копией и проверкой SHA-256.
+- Предлагает 3 уровня света в меню [L]. Уровень 3 выглядит лучше, но **снижает FPS**.
+- Восстанавливает настройки через пункт [7].
+- Полностью переведён на английский и русский языки (меню [9]); испанский, французский, итальянский и турецкий используют английский для непереведённых экранов.
+
+### Как пользоваться
+1. Закройте игру.
+2. Распакуйте файлы в папку `AconteseAMDLegacy`.
+3. Откройте `otimizar_vulkan_rx580.bat`.
+4. В первый раз выберите [A] → 1, затем [6].
+5. Запускайте игру через пункт [1].
+
+**Баг с солнцем:** если солнце исчезло, используйте [6] (пресет 1), апскейлер **A** и экспозицию **1**.
+
+**Производительность:** около 14 FPS на тестовом ПК. Результаты могут отличаться.
+
 ## Créditos / Credits
 Acontese AMD Legacy: [baianoleek2/acontese-amd-legacy](https://git.gtahub.st/baianoleek2/acontese-amd-legacy)
 
-Otimizador / Optimizer BY: @_EUFROST
+Otimizador / Optimizer / Оптимизатор BY: @_EUFROST
